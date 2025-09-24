@@ -23,6 +23,7 @@ namespace pr1
     /// 
     /// </summary>
     // Добавлен комментарий
+    // Git
     
     public partial class MainWindow : Window
     {
