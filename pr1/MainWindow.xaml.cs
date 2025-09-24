@@ -22,6 +22,8 @@ namespace pr1
     /// Логика взаимодействия для MainWindow.xaml
     /// 
     /// </summary>
+    // Добавлен комментарий
+    
     public partial class MainWindow : Window
     {
         public MainWindow()
@@ -74,7 +76,12 @@ namespace pr1
                         Massiv.Save(mas);
                         break;
                     case "open":
-                        Massiv.Open(ref mas);
+                        try { Massiv.Open(ref mas);}
+                        catch
+                        {
+                            MessageBox.Show("Битый массив");
+                        }
+                        
 
                         dg.ItemsSource = VisualArray.ToDataTable(mas).DefaultView;
                         break;
